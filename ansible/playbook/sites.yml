@@ -1,0 +1,9 @@
+---
+
+
+- name: Lancement Setup_apache2
+  import_playbook: Setup_apache2.yml
+- name: Lancement docker 
+  import_playbook: setup_docker.yml  
+- name: Clonage git
+  import_playbook: setup_git.yml

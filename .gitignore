@@ -1,0 +1,6 @@
+# .gitignore
+*.tfstate
+*.tfstate.backup
+*.tfvars
+*.env
+.terraform/
